@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Menu Restaurant</title>
+  <!-- Bootstrap 3 -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <!-- CSS personnalisé -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+  <nav class="navbar navbar-default navbar-static-top">
+    <div class="container">
+      <!-- Nom du restaurant à gauche -->
+      <div class="navbar-header">
+        <a class="navbar-brand" href="#">Le Menu</a>
+      </div>
+
+      <!-- Bouton burger & menu à droite -->
+      <div class="collapse navbar-collapse navbar-right" id="navbar-menu">
+        <ul class="nav navbar-nav">
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#a-propos">À propos de nous</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<section id="hero" class="bg-dark text-white text-center" style="background-image: url('image-plat.jpg'); background-size: cover; background-position: center; padding: 120px 0;">
+  <div class="container">
+    <h1 class="display-4">Bienvenue chez Le Menu</h1>
+    <p class="lead">Découvrez nos plats faits maison</p>
+    <a href="#menu" class="btn btn-warning btn-lg">Voir le menu</a>
+  </div>
+</section>
+<section id="menu" class="py-5">
+  <div class="container">
+    <h2 class="text-center">Notre Menu</h2>
+    <div class="row mt-4">
+      <!-- Plat 1 -->
+      <div class="col-md-4">
+        <div class="thumbnail">
+          <img src="./1.jpg" alt="Plat 1">
+          <div class="caption">
+            <h4>Viande grillée</h4>
+            <p>Viande grillée avec des légumes et une sauce spéciale.</p>
+            <p><strong>3500 FCFA</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 2 -->
+      <div class="col-md-4">
+        <div class="thumbnail">
+          <img src="./2.jpg" alt="Plat 2">
+          <div class="caption">
+            <h4>Brochette de viande</h4>
+            <p>Brochette de viande grillée avec des légumes.</p>
+            <p><strong>1500 FCFA</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plat 3 -->
+      <div class="col-md-4">
+        <div class="thumbnail">
+          <img src="./4.jpg" alt="Plat 3">
+          <div class="caption">
+            <h4>Riz au poulet</h4>
+            <p>Riz cuit avec du poulet et des légumes.</p>
+            <p><strong>2500 FCFA</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="a-propos" class="py-5">
+  <div class="container">
+    <div class="row">
+      <!-- Colonne image -->
+      <div class="col-md-6">
+        <img src="./darkmoon_art-menu-3167859_1920.jpg" class="img-responsive img-rounded" alt="Restaurant">
+      </div>
+      <!-- Colonne texte -->
+      <div class="col-md-6">
+        <h2>À propos de nous</h2>
+        <p>
+          Le Menu est un restaurant familial situé au cœur de la ville. 
+          Nous utilisons des produits locaux et de saison pour vous servir 
+          des plats authentiques et savoureux.
+        </p>
+        <p>
+          Notre équipe est passionnée par la cuisine et le service à la clientèle, 
+          pour que chaque visite soit une expérience mémorable.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="bg-dark text-white py-5">
+  <div class="container">
+    <h2 class="text-center">Contactez-nous</h2>
+    <div class="row">
+      <div class="col-md-8 col-md-offset-2">
+        <form>
+          <div class="form-group">
+            <label for="nom">Nom</label>
+            <input type="text" class="form-control" id="nom" placeholder="Votre nom">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Votre email">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Votre message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-warning">Envoyer</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="contact" class="footer-principal">
+
+    <div class="container">
+
+        <!-- Grille du footer en 3 colonnes sur desktop, 1 sur mobile -->
+        <div class="row g-5">
+
+            <!-- COLONNE 1 : Logo + description -->
+            <div class="col-12 col-md-4">
+                <div class="footer-marque">
+                    <!-- Logo répété dans le footer -->
+                    <div class="footer-logo">
+                        <i class="bi bi-bag-heart-fill"></i>
+                        Le Menu
+                    </div>
+                    <p>
+                        Votre boutique de confiance pour des produits de qualité supérieure.
+                        Livraison partout en Afrique de l'Ouest.
+                    </p>
+                    <!-- Icônes des réseaux sociaux -->
+                    <div class="reseaux-sociaux">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-square-x-twitter"></i></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-square-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLONNE 2 : Liens rapides -->
+            <div class="col-12 col-md-4">
+                <h4 class="footer-titre-col">Liens rapides</h4>
+                <!-- Liste de liens sans style de liste (grâce au CSS) -->
+                <ul class="footer-liste">
+                    <li><a href="#accueil"><i class="bi bi-chevron-right"></i> Accueil</a></li>
+                    <li><a href="#produits"><i class="bi bi-chevron-right"></i> Produits</a></li>
+                    <li><a href="#apropos"><i class="bi bi-chevron-right"></i> À propos</a></li>
+                    <li><a href="#"><i class="bi bi-chevron-right"></i> Politique de retour</a></li>
+                    <li><a href="#"><i class="bi bi-chevron-right"></i> FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- COLONNE 3 : Informations de contact -->
+            <div class="col-12 col-md-4">
+                <h4 class="footer-titre-col">Nous contacter</h4>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>Dakar, Sénégal — Almadies</span>
+                    </li>
+                    <li>
+                        <i class="bi bi-telephone-fill"></i>
+                        <span>+221 77 000 00 00</span>
+                    </li>
+                    <li>
+                        <i class="bi bi-envelope-fill"></i>
+                        <span>contact@lelux.sn</span>
+                    </li>
+                    <li>
+                        <i class="bi bi-clock-fill"></i>
+                        <span>Lun–Sam : 9h – 19h</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+
+        <!-- BARRE DU BAS : copyright + moyens de paiement -->
+        <div class="footer-bas">
+            <p>© 2025 Le Menu. Tous droits réservés.</p>
+   
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+  
+
+  <!-- Scripts Bootstrap 3 (nécessaires pour le menu burger) -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>

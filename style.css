@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    /* --- Couleurs principales --- */
+    --ivoire:       #faf6f1;  /* Blanc cassé chaud — fond général des pages */
+    --or:           #c9a96e;  /* Doré — couleur d'accent (boutons, titres) */
+    --or-fonce:     #a8864f;  /* Doré plus foncé — utilisé au survol des boutons */
+    --nuit:         #1c1917;  /* Presque noir — texte principal, fond footer */
+    --nuit-doux:    #2d2926;  /* Noir légèrement plus clair — navbar */
+    --gris:         #6b6560;  /* Gris moyen — texte secondaire */
+    --gris-clair:   #ede8e3;  /* Gris très clair — bordures, fonds légers */
+    --rouge-promo:  #c0392b;  /* Rouge — badge "Soldes" */
+    --vert-nouveau: #27ae60;  /* Vert — badge "Nouveau" */
+
+    /* --- Typographie --- */
+    --police-titre: 'Roboto', Georgia, serif; /* Police élégante pour les titres */
+    --police-corps: 'Roboto', Helvetica, sans-serif;     /* Police moderne pour le texte */
+
+    /* --- Effets --- */
+    --ombre-douce:  0 2px 20px rgba(0,0,0,0.08);            /* Ombre légère pour les cartes */
+    --ombre-hover:  0 8px 40px rgba(0,0,0,0.15);            /* Ombre plus forte au survol */
+    --rayon:        10px;                                    /* Arrondi des coins */
+    --transition:   all 0.3s cubic-bezier(0.4, 0, 0.2, 1); /* Animation fluide et naturelle */
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+.navbar {
+    position: fixed;               /* Reste collée en haut même au scroll */
+    top: 0;                        /* Positionnée tout en haut */
+    left: 0;                       /* Depuis le bord gauche */
+    width: 100%;                   /* Toute la largeur de la fenêtre */
+    z-index: 1000;                 /* Au-dessus de tout le reste */
+    padding: 20px 0;               /* Espacement vertical interne */
+    transition: var(--transition); /* Animation fluide lors du scroll */
+    background-color: var(--or); /* Fond doré pour la navbar */
+    
+    
+}
+.py-5 {
+  padding: 40px 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+.footer-principal {
+    background-color: var(--nuit);         /* Fond très sombre */
+    color: rgba(255,255,255,0.7);          /* Texte blanc semi-transparent */
+    padding: 70px 0 0;
+    font-size: 0.9rem;
+}
+
+.footer-logo {
+    font-family: var(--police-titre);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+.footer-logo i { color: var(--or); }
+
+.footer-marque p {
+    line-height: 1.8;
+    margin-bottom: 24px;
+    color: rgba(255,255,255,0.6);
+}
+
+/* Icônes des réseaux sociaux */
+.reseaux-sociaux {
+    display: flex;
+    gap: 12px;
+}
+.reseaux-sociaux a {
+    width: 38px;
+    height: 38px;
+    background-color: rgba(255,255,255,0.08);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.7);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+.reseaux-sociaux a:hover {
+    background-color: var(--or);
+    color: var(--nuit);
+    transform: translateY(-3px);
+}
+
+.footer-titre-col {
+    font-family: var(--police-titre);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Liste des liens rapides */
+.footer-liste {
+    list-style: none; /* Supprime les puces */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer-liste a {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: var(--transition);
+}
+.footer-liste a:hover {
+    color: var(--or);
+    padding-left: 4px; /* Légère indentation au survol */
+}
+
+/* Informations de contact */
+.footer-contact {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.footer-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: rgba(255,255,255,0.6);
+}
+.footer-contact i {
+    color: var(--or);  /* Icônes dorées */
+    margin-top: 3px;
+    flex-shrink: 0;    /* L'icône ne rétrécit pas */
+}
+
+/* Barre du bas : copyright + moyens de paiement */
+.footer-bas {
+    margin-top: 50px;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.footer-bas p {
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.4);
+}
+
+.paiements {
+    display: flex;
+    gap: 14px;
+}
+.paiements i {
+    font-size: 1.4rem;
+    color: rgba(255,255,255,0.4);
+    transition: var(--transition);
+}
+.paiements i:hover { color: var(--or); }
+
+/* 
+   RESPONSIVE — TABLETTE (max 991px)
+   
+   "@media" = règle conditionnelle.
+   Tout ce bloc ne s'applique QUE si l'écran fait max 991px.
+   */
+@media (max-width: 991px) {
+    .hero-section {
+        background-attachment: scroll; /* Désactive le parallaxe sur iOS (bug connu) */
+    }
+    .hero-titre {
+        font-size: 2.8rem;
+    }
+}
+
+
+/* 
+   RESPONSIVE — MOBILE (max 767px)
+   S'applique sur les téléphones (moins de 768px de large).
+*/
+@media (max-width: 767px) {
+
+    .hero-section {
+        height: auto;
+        min-height: 100vh;
+        padding: 120px 20px 60px;
+    }
+
+    .hero-titre       { font-size: 2.2rem; }
+    .hero-description { font-size: 1rem; }
+
+    /* Boutons empilés verticalement sur mobile */
+    .hero-boutons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-hero-principal,
+    .btn-hero-secondaire {
+        width: 100%;
+        justify-content: center;
+        max-width: 300px;
+    }
+
+    /* On cache les séparateurs entre les stats sur mobile */
+    .separateur-stat { display: none; }
+
+    .section-produits,
+    .section-apropos  { padding: 60px 0; }
+
+    .carte-image img  { height: 200px; }
+
+    .footer-principal { padding: 50px 0 0; }
+
+    /* Copyright et paiements centrés sur mobile */
+    .footer-bas {
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+
+/* 
+   RESPONSIVE — PETIT MOBILE (max 480px)
+   Pour les petits téléphones (iPhone SE, Galaxy A, etc.)
+    */
+@media (max-width: 480px) {
+
+    .hero-titre   { font-size: 1.9rem; }
+    .titre-section { font-size: 1.8rem; }
+    .carte-image img { height: 180px; }
+
+    /* Prix et bouton en colonne sur très petit écran */
+    .carte-pied {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /* Bouton "Acheter" pleine largeur */
+    .btn-acheter {
+        justify-content: center;
+        width: 100%;
+    }
+}
